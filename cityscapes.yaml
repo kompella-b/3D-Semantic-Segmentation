@@ -1,0 +1,10 @@
+# cityscapes.yaml
+path: /Users/bhuvan/Northeastern/PRCV/p4/yolo_cityscapes
+train: train
+val: val
+test: val
+nc: 3
+names:
+  0: car
+  1: person
+  2: bicycle
